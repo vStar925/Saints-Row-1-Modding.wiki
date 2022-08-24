@@ -1,7 +1,7 @@
 # Installing & Creating Mods
 I. Everything You'll Need
 ------------------
-* [Gibbed.Volition](https://github.com/gibbed/Gibbed.Volition/releases/tag/1.0.2)
+* [Gibbed.Volition](https://github.com/gibbed/Gibbed.Volition/releases/tag/1.0.2) (A modified release is available here that includes all the tools you'll need)
 
 * An .iso of Saints Row 1
 
