@@ -41,8 +41,6 @@ III. Extracting .vpp_xbox2 files
 ![](https://i1.lensdump.com/i/1QTSIM.png) 
 
 4. Run _unpack_pegfiles.bat_ if you haven't already. A folder will be created in SR1 Mod Tools with the extracted contents. 
-
-! **_Just installing mods and don't care about making your own? Skip to Section V_**
 	
 IV. Extracting .peg_xbox2 files
 ---
